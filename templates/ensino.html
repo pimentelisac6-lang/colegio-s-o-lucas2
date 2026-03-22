@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portal do Aluno - Níveis de Ensino</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='ensino.css') }}">
+</head>
+<body>
+
+    <div class="header-logo">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4ueKfLDH-IVFnPK1JTz2yff9TLAm7V6mTbw&s" alt="Logo do Colégio">
+    </div>
+
+    <h1>Selecione o Nível de Ensino</h1>
+
+    <div class="container">
+        <a href="/fundamental1" class="card">
+            <div class="icon-box">✏️</div>
+            <h2>Ensino Fundamental I</h2>
+            <p>Do 1º ao 5º ano</p>
+        </a>
+
+        <a href="/fundamental2" class="card">
+            <div class="icon-box">📖</div>
+            <h2>Ensino Fundamental II</h2>
+            <p>Do 6º ao 9º ano</p>
+        </a>
+
+        <a href="/ensino_medio" class="card">
+            <div class="icon-box">🎓</div>
+            <h2>Ensino Médio</h2>
+            <p>1ª a 3ª série</p>
+        </a>
+    </div>
+
+</body>
+</html>

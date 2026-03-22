@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>saiba-mais</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='saiba.css') }}">
+</head>
+<body>
+    <a href="/colegio" class="back-link">← Voltar para Início</a>
+
+    <div class="teacher-card">
+        <img src="{{ url_for('static', filename='professores.png') }}" alt="Professor Renomado" class="teacher-image">
+        
+        <div class="content">
+            <span class="badge">Destaque</span>
+            <h2>Corpo Docente Renomado</h2>
+            <p>
+                Contamos com profissionais especialistas e mestres que são referência no mercado de trabalho, prontos para guiar sua jornada acadêmica com excelência.
+            </p>
+            <a href="https://www.instagram.com/colegiosaolucas/" class="cta-button">Conheça mais</a>
+        </div>
+    </div>
+
+</body>
+</html>

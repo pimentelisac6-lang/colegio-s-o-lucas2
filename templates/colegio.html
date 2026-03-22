@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}COLEGIO{% endblock %}</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='colegio.css') }}">
+</head>
+<body>
+    <!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<header class="main-header">
+        <div class="header-content container">
+            <div class="logo">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4ueKfLDH-IVFnPK1JTz2yff9TLAm7V6mTbw&s" alt="Logo Colégio São Lucas">
+            </div>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="/">Início</a></li>
+                    <li><a href="#sobre">Sobre</a></li>
+                    <li><a href="/ensino">Ensino</a></li>
+                    <li><a href="#rodape-contato">Contato</a></li>
+                </ul>
+            </nav>
+            <div class="header-actions">
+                <a href="/colegio" class="btn-header">colegio</a>
+                <a href="/login" class="btn-header">Login</a>
+                <a href="/cadastro" class="btn-header btn-cadastro">Cadastro</a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero-section">
+            <div class="hero-content container">
+                <h1>Colégio São Lucas</h1>
+                <p>Ensino de qualidade para um futuro brilhante. Transformando vidas através da educação.</p>
+                <div class="hero-buttons">
+                    <a href="/saiba" class="btn-primary">Saiba Mais</a>
+
+                </div>
+            </div>
+        </section>
+
+        <section id="sobre" class="container-cards">
+            <div class="info-grid container">
+                <div class="info-card">
+                    <i class="fas fa-graduation-cap icon-lg"></i>
+                    <h3>Educação de Excelência</h3>
+                    <p>Metodologia inovadora e professores qualificados para o desenvolvimento integral dos alunos.</p>
+                </div>
+                <div class="info-card">
+                    <i class="fas fa-book icon-lg"></i>
+                    <h3>Material Didático</h3>
+                    <p>Conteúdo atualizado e recursos que facilitam o aprendizado em todas as etapas.</p>
+                </div>
+                <div class="info-card">
+                    <i class="fas fa-users icon-lg"></i>
+                    <h3>Ambiente Acolhedor</h3>
+                    <p>Um espaço seguro e estimulante para o crescimento social e emocional.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="call-to-action">
+            <div class="cta-content container">
+                <h2>Faça parte da nossa comunidade!</h2>
+                <p>Matrículas abertas para o próximo ano letivo. Entre em contato e agende uma visita.</p>
+                <a href="https://www.instagram.com/colegiosaolucas/" class="btn-primary">Fale Conosco</a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="main-footer" id="rodape-contato">
+        <div class="footer-content container">
+            <div class="footer-logo">
+                
+            <div class="footer-links">
+                <h3>Links Úteis</h3>
+                <ul>
+                    <li><a href="#">Privacidade</a></li>
+                    <li><a href="#">Termos de Uso</a></li>
+                    <li><a href="#">Trabalhe Conosco</a></li>
+                </ul>
+            </div>
+            <div class="footer-contact">
+                <h3>Contato</h3>
+                <p><i class="fas fa-phone"></i> +55 82 99652-8744</p>
+                <p><i class="fas fa-envelope"></i> contato@saolucas.com</p>
+                <p><i class="fas fa-map-marker-alt"></i>Rua Paulo Afonso, 333 - Primavera, Arapiraca 57304</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Colégio São Lucas. Todos os direitos reservados.</p>
+        </div>
+        <nav class="navbar-usuario">
+
+    </footer>
+    
+</body>
+</html>

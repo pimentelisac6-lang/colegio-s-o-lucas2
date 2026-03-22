@@ -1,0 +1,101 @@
+/* Importando uma fonte moderna */
+@import url('https://fonts.googleapis.com/css2?family=Segoe+UI:wght@400;600&display=swap');
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f0f7ff; /* Azul bem clarinho de fundo */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.container {
+    background-color: #ffffff; /* Fundo branco para o conteúdo */
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1); /* Sombra suave */
+    text-align: center;
+    width: 320px;
+}
+
+h1 {
+    color: #1a4a8e; /* Azul escuro elegante */
+    margin-bottom: 30px;
+    font-size: 24px;
+    text-transform: capitalize;
+}
+
+nav {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+a {
+    text-decoration: none;
+    color: #ffffff;
+    background-color: #3498db; /* Azul vibrante */
+    padding: 12px 20px;
+    border-radius: 8px;
+    font-weight: 600;
+    transition: all 0.3s ease; /* Efeito suave ao passar o mouse */
+}
+
+/* Efeito ao passar o mouse nos botões */
+a:hover {
+    background-color: #2980b9;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(52, 152, 219, 0.3);
+}
+/* Posicionamento do cabeçalho de usuário */
+.navbar-usuario {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    display: flex;
+    flex-direction: row; /* Garante que fiquem lado a lado */
+    align-items: center;
+}
+
+.user-info {
+    display: flex;
+    align-items: center;
+    gap: 15px; /* Espaço entre o nome e o botão */
+    background: white;
+    padding: 10px 20px;
+    border-radius: 50px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+}
+
+.user-info span {
+    color: #1a4a8e;
+    font-weight: 600;
+}
+
+.btn-logout {
+    text-decoration: none;
+    color: #ffffff; /* Vermelho para o Sair */
+    font-weight: bold;
+    font-size: 0.9em;
+    padding: 5px 12px;
+    border: 1px solid #ffffff;
+    border-radius: 5px;
+    transition: all 0.3s;
+}
+
+.btn-logout:hover {
+    background-color: #e74c3c;
+    color: white;
+}
+
+/* Ajuste no seletor 'a' geral para não afetar o logout */
+.btn {
+    display: block; /* Faz os botões do centro ficarem um abaixo do outro */
+    margin-bottom: 10px;
+}
+
+
+

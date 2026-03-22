@@ -1,0 +1,119 @@
+:root {
+            --azul-escuro: #003366;
+            --azul-claro: #0056b3;
+            --azul-suave: #eef4fb;
+            --branco: #ffffff;
+            --cinza-texto: #555;
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--azul-suave);
+            color: var(--azul-escuro);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        /* Espaço configurado para a Logo */
+        .header-logo {
+            margin-top: 40px;
+            margin-bottom: 20px;
+            width: 200px; /* Ajuste conforme necessário */
+            height: 100px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color: var(--branco);
+            border-radius: 12px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+            padding: 10px;
+        }
+
+        .header-logo img {
+            max-width: 100%;
+            max-height: 100%;
+            object-fit: contain;
+        }
+
+        h1 {
+            font-weight: 700;
+            font-size: 2rem;
+            margin-bottom: 40px;
+            text-align: center;
+        }
+
+        /* Grid de Opções */
+        .container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+            width: 90%;
+            max-width: 1100px;
+            padding-bottom: 50px;
+        }
+
+        /* Estilo dos Cards */
+        .card {
+            background: var(--branco);
+            border-bottom: 5px solid var(--azul-claro);
+            border-radius: 15px;
+            padding: 40px 20px;
+            text-align: center;
+            text-decoration: none;
+            transition: all 0.3s ease;
+            box-shadow: 0 8px 15px rgba(0,0,0,0.08);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 12px 25px rgba(0,51,102,0.15);
+            background-color: var(--azul-claro);
+            border-bottom-color: var(--azul-escuro);
+        }
+
+        .card .icon-box {
+            width: 70px;
+            height: 70px;
+            background: var(--azul-suave);
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 30px;
+            margin-bottom: 20px;
+            transition: background 0.3s ease;
+        }
+
+        .card:hover .icon-box {
+            background: var(--branco);
+        }
+
+        .card h2 {
+            margin: 10px 0;
+            font-size: 1.4rem;
+            color: var(--azul-escuro);
+            transition: color 0.3s ease;
+        }
+
+        .card p {
+            color: var(--cinza-texto);
+            font-size: 0.95rem;
+            transition: color 0.3s ease;
+        }
+
+        .card:hover h2, .card:hover p {
+            color: var(--branco);
+        }
+
+        /* Responsividade para telas menores */
+        @media (max-width: 600px) {
+            h1 { font-size: 1.5rem; }
+            .container { grid-template-columns: 1fr; }
+        }

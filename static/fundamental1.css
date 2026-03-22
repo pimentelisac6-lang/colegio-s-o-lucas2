@@ -1,0 +1,131 @@
+:root {
+    --f1-green: #4caf50;
+    --f1-orange: #ff9800;
+    --f1-blue: #03a9f4;
+    --f1-pink: #e91e63;
+    --bg-soft: #fffdf9;
+}
+
+body {
+    font-family: 'Comic Sans MS', 'Inter', sans-serif; /* Uma fonte amigável */
+    background-color: var(--bg-soft);
+    margin: 0;
+    color: #444;
+}
+
+.f1-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 40px 20px;
+}
+
+.tagline {
+    background: var(--f1-pink);
+    color: white;
+    padding: 5px 15px;
+    border-radius: 50px;
+    font-weight: bold;
+    font-size: 0.8rem;
+}
+
+.info-texto h1 {
+    font-size: 3rem;
+    color: var(--f1-blue);
+    margin: 15px 0;
+    font-weight: 900;
+}
+
+/* Galeria com estilo de "fotos coladas" */
+.galeria-destaque {
+    display: flex;
+    gap: 25px;
+    margin: 40px 0;
+}
+
+.card-ilustrado {
+    flex: 1;
+    border: 8px solid white;
+    border-radius: 30px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    overflow: hidden;
+    position: relative;
+    transform: rotate(-1deg); /* Efeito de foto real */
+}
+
+.card-ilustrado:nth-child(2) { transform: rotate(1.5deg); }
+
+.card-ilustrado img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+}
+
+.selo-f1 {
+    position: absolute;
+    bottom: 20px;
+    left: 20px;
+    background: var(--f1-orange);
+    color: white;
+    padding: 8px 15px;
+    border-radius: 20px;
+    font-weight: bold;
+}
+
+/* Cards Coloridos */
+.grid-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+    margin-top: 40px;
+}
+
+.card {
+    padding: 30px;
+    border-radius: 40px; /* Bordas bem redondas */
+    text-align: center;
+    color: white;
+    transition: 0.3s;
+}
+
+.card.verde { background: var(--f1-green); }
+.card.laranja { background: var(--f1-orange); }
+.card.azul { background: var(--f1-blue); }
+
+.card:hover { transform: scale(1.05); }
+
+.card .icon { font-size: 40px; margin-bottom: 10px; }
+
+/* Galeria de Fotos */
+.grid-fotos {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+}
+
+.foto-card {
+    background: white;
+    padding: 10px;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+.foto-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.foto-card figcaption {
+    text-align: center;
+    padding-top: 10px;
+    font-weight: bold;
+    color: var(--f1-blue);
+    font-size: 0.8rem;
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+    .galeria-destaque { flex-direction: column; }
+    .grid-fotos { grid-template-columns: 1fr 1fr; }
+}

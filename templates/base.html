@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>COLEGIO SÃO LUCAS</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='base.css') }}">
+</head>
+<body>
+    <div class="navbar-usuario">
+        {% if session.get('user_nome') %}
+            <span class="user-info">Olá, {{ session['user_nome'] }}</span>
+            <a href="{{ url_for('logout') }}" class="btn-sair">Sair</a>
+        {% endif %}
+    </div>
+
+    {% block content %}
+    {% endblock %}
+</body>
+</html>

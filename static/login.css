@@ -1,0 +1,129 @@
+/* Definindo as cores e o fundo */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #004e92, #000428); /* Degradê azul profundo */
+            height: 100vh;
+            margin: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        /* Container do formulário */
+        .login-container {
+            background-color: white;
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0px 10px 25px rgba(0, 0, 0, 0.3);
+            width: 350px;
+            text-align: center;
+        }
+
+        /* Espaço para a Logo */
+        .logo-placeholder {
+            width: 100px;
+            height: 100px;
+            background-color: #f0f0f0;
+            border: 2px dashed #004e92; /* Borda pontilhada para indicar onde por a logo */
+            margin: 0 auto 20px auto;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 50%;
+            color: #004e92;
+            font-weight: bold;
+        }
+
+        /* Estilização dos inputs */
+        .input-group {
+            margin-bottom: 20px;
+            text-align: left;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 5px;
+            color: #333;
+            font-weight: 600;
+        }
+
+        input[type="email"],
+        input[type="password"] {
+            width: 100%;
+            padding: 12px;
+            box-sizing: border-box;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+            outline: none;
+            transition: border-color 0.3s;
+        }
+
+        input:focus {
+            border-color: #004e92;
+        }
+
+        /* Estilização do Botão */
+        button {
+            width: 100%;
+            padding: 12px;
+            background-color: #004e92;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            font-size: 16px;
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+
+        button:hover {
+            background-color: #003366;
+        }
+        
+.btn-outline:hover {
+    background-color: #3b90ce;
+    color: white;
+}
+
+
+
+.navbar-usuario {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    font-family: Arial, sans-serif;
+}
+
+.user-info span {
+    font-weight: bold;
+    color: #ffffff; /* Azul combinando com a logo do Colégio */
+    margin-right: 15px;
+}
+
+.btn-logout {
+    text-decoration: none;
+    color: #ff4444;
+    font-size: 0.9em;
+    border: 1px solid #ff4444;
+    padding: 5px 10px;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.btn-logout:hover {
+    background-color: #ff4444;
+    color: white;
+}
+.btn-logout {
+    text-decoration: none;
+    color: #ff4444;
+    font-size: 0.9em;
+    border: 1px solid #ff4444;
+    padding: 5px 10px;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.btn-logout:hover {
+    background-color: #ff4444;
+    color: white;
+}

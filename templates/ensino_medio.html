@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Colégio São Lucas - Ensino Fundamental II</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='ensino_medio.css') }}">
+</head>
+<body>
+
+<div class="voltar">
+    <a href="/colegio" class="btn-voltar">← Voltar para Início</a>
+</div>
+
+<section class="fundamental2-container">
+    <div class="info-texto">
+        <span class="tagline">CONSTRUINDO CONHECIMENTO</span>
+        <h1>ENSINO MEDIO</h1>
+        <p class="descricao">
+            O Ensino Médio do Colégio São Lucas foca na preparação integral, unindo excelência acadêmica ao desenvolvimento humano.
+            <strong>pensamento crítico, a autonomia e a curiosidade intelectual.</strong> 
+        </p>
+        <p class="frase-inspiracao">
+            "O sucesso é a soma de pequenos esforços repetidos dia após dia"
+        </p>
+    </div>
+
+    <div class="galeria-destaque">
+        <div class="card-principal">
+            <img src="{{ url_for('static', filename='grupo.png') }}" alt="Estudantes em grupo">
+            <div class="overlay-frase">Estudantes em grupo</div>
+        </div>
+        <div class="card-secundario">
+            <img src="{{ url_for('static', filename='ed.fisica.jpeg') }}" alt="Atividades esportivas">
+            <div class="overlay-frase">Atividades esportivas</div>
+        </div>
+    </div>
+
+    <section class="diferenciais">
+        <h2>O que faz a nossa base ser forte?</h2>
+        <div class="grid-cards">
+            <div class="card">
+                <div class="icon">🔬</div>
+                <h3>Enem</h3>
+                <p>O caminho para a nota mil começa aqui.</p>
+            </div>
+            <div class="card">
+                <div class="icon">📚</div>
+                <h3>Hábito de Estudo</h3>
+                <p>Acompanhamento pedagógico para organizar a rotina e as novas disciplinas.</p>
+            </div>
+            <div class="card">
+                <div class="icon">🤝</div>
+                <h3>Convivência Ética</h3>
+                <p>Projetos que trabalham a empatia, o respeito e a resolução de conflitos.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="galeria-fotos">
+        <h2>Projetos da escola</h2>
+        <div class="grid-fotos">
+            <figure class="foto-item">
+                <img src="{{ url_for('static', filename='foto7.jpeg') }}" alt="Laboratório">
+                <figcaption>Projeto-Literatilucas</figcaption>
+            </figure>
+            <figure class="foto-item">
+                <img src="{{ url_for('static', filename='foto9.png') }}" alt="Artes">
+                <figcaption>QUADRILUCAS</figcaption>
+            </figure>
+            <figure class="foto-item">
+                <img src="{{ url_for('static', filename='foto10.png') }}" alt="Pátio">
+                <figcaption>CARNALUCAS</figcaption>
+            </figure>
+            <figure class="foto-item">
+                <img src="{{ url_for('static', filename='gincana.jpeg') }}" alt="Formatura 9 ano">
+                <figcaption>GINCANA</figcaption>
+            </figure>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Colégio São Lucas. Todos os direitos reservados.

@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SITE</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='home.css') }}">
+<body>
+<div class="container">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4ueKfLDH-IVFnPK1JTz2yff9TLAm7V6mTbw&s" alt="Logo do Colégio" class="logo">
+    
+    <h1>Seja bem vindo</h1>
+
+    
+    <a href="/colegio" class="btn">Colégio</a>
+    <a href="/cadastro" class="btn">Cadastrar-se</a>
+    <a href="/login" class="btn btn-outline">Login</a>
+    <nav class="navbar-usuario">
+    {% if session['user_id'] %}
+        <div class="user-info">
+            <span>Olá, {{ session['user_nome'] }}</span>
+            <a href="{{ url_for('logout') }}" class="btn-logout">Sair</a>
+        </div>
+    {% endif %}
+</nav>
+</div>
+</body>
+</html>

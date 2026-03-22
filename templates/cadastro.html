@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CADASTRO</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='cadastro.css') }}">
+</head>
+<body>
+    <div class="container">
+        <div class="card">
+            <div class="header">
+                <h2>Crie sua conta</h2>
+                <p>Preencha os dados abaixo para se cadastrar</p>
+            </div>
+
+            <form action="/cadastrar" method="POST">
+                <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+                <div class="input-group">
+                    <label for="nome">Nome Completo</label>
+                    <input type="text" id="nome" name="nome" placeholder="Digite seu nome" required>
+                </div>
+
+                <div class="input-group">
+                    <label for="email">E-mail</label>
+                    <input type="email" id="email" name="email" placeholder="seuemail@exemplo.com" required>
+                </div>
+                <div class="input-group">
+                    <label for="senha">idade</label>
+                    <input type="number" id="idade" name="idade" placeholder="sua idade" required>
+                </div>
+                <div class="input-group">
+                    <label for="senha">Senha</label>
+                    <input type="password" id="senha" name="senha" placeholder="Crie uma senha" required>
+                </div>
+                
+
+                <div class="actions">
+                    <button type="submit" class="btn-primary">Cadastrar</button>
+                    <a href="/" class="btn-outline">Voltar</a>
+<div class="main-container">
+        {% with messages = get_flashed_messages() %}
+          {% if messages %}
+            <div class="alert-container">
+              {% for message in messages %}
+                <p class="alert-message">{{ message }}</p>
+              {% endfor %}
+            </div>
+          {% endif %}
+        {% endwith %}                    
+                </div>
+            </form>
+        </div>
+    </div>
+</body>
+</html>
